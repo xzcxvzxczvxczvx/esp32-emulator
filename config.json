@@ -1,0 +1,27 @@
+{
+  "display": {
+    "width": 240,
+    "height": 135,
+    "hardware_rotation_offset": 3
+  },
+  "pages": [
+    {
+      "id": 1,
+      "name": "debug",
+      "function": "showDebugPage",
+      "rotation": true,
+      "font": "none"
+    },
+    {
+      "id": 2,
+      "name": "example",
+      "function": "showExamplePage",
+      "rotation": false,
+      "font": "mono9pt7b"
+    }
+  ],
+  "sensors": {
+    "humidity": "humidity",
+    "temperature": "temperature"
+  }
+}
